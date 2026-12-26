@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "2.3",
-  "apkUrl": "https://raw.githubusercontent.com/mostafayosri2018-alt/router-guard-updates/main/router-guard-v2.3.apk",
-  "notes": "شبكة العمدة: شكل قرية الفجر الجديد، خلفية لكل قسم، وشاشة تجربة سريعة تعرفك إيه اشتغل وإيه لا"
+  "versionCode": 6,
+  "versionName": "2.4",
+  "apkUrl": "https://raw.githubusercontent.com/mostafayosri2018-alt/router-guard-updates/main/router-guard-v2.4.apk",
+  "notes": "شبكة العمدة: إصلاح دخول الراوتر (قراءة صفحة الدخول والتوكن والتحويلات)، رسائل عربية واضحة، وشريط سفلي جديد بأيقونات مرسومة ملونة"
 }
